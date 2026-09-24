@@ -1,0 +1,12 @@
+# Versions used for the results in results/ (Python 3.10)
+torch==2.7.1
+transformers==4.53.2
+datasets==4.0.0
+scikit-learn==1.7.1
+numpy==1.26.4
+pandas==2.3.1
+matplotlib==3.10.3
+seaborn==0.13.2
+shap==0.48.0
+captum==0.8.0
+tqdm==4.67.1

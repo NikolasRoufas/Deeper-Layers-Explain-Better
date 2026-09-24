@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Deeper-Layers-Explain-Better"
+authors:
+  - family-names: Roufas
+    given-names: Nikolaos
+repository-code: "https://github.com/NikolasRoufas/Deeper-Layers-Explain-Better"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Do Deeper Layers Explain Better? An LID-Based Study of Transformer Explainability"
+  authors:
+    - family-names: Roufas
+      given-names: Nikolaos
+    - family-names: Kanavos
+      given-names: Athanasios
+    - family-names: Karamitsos
+      given-names: Ioannis
+    - family-names: Al-Hussaeni
+      given-names: Khalil
+    - family-names: Maragoudakis
+      given-names: Manolis
+  collection-title: "2025 IEEE International Conference on Big Data (BigData)"
+  publisher:
+    name: IEEE
+  year: 2025
+  doi: "10.1109/BigData66926.2025.11402387"
+  url: "https://ieeexplore.ieee.org/document/11402387"
