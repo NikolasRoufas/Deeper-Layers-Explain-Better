@@ -91,6 +91,16 @@ Layer 0 is reported as `null`: the `[CLS]` vector at the embedding layer is the 
 (token + position 0 + segment embedding), so all neighbour distances are zero and LID is undefined.
 It is excluded from the analysis, as in the paper.
 
+## Data on Hugging Face
+
+The layer-wise LID results in `results/` are also available as a Hugging Face dataset, with a re-computation report:
+[kanekiii/deeper-layers-lid-bert](https://huggingface.co/datasets/kanekiii/deeper-layers-lid-bert)
+
+```python
+from datasets import load_dataset
+lid = load_dataset("kanekiii/deeper-layers-lid-bert", split="train").to_pandas()
+```
+
 ## Scope and reproducibility notes
 
 This repository contains the code that produced the **layer-wise LID results** (Fig. 1 and the LID
