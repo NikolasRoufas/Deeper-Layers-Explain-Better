@@ -1,5 +1,10 @@
 # Do Deeper Layers Explain Better?
 
+[![Dataset on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-deeper--layers--lid--bert-blue)](https://huggingface.co/datasets/kanekiii/deeper-layers-lid-bert)
+[![Interactive demo on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Layer--wise%20LID-blue)](https://huggingface.co/spaces/kanekiii/deeper-layers-lid)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FBigData66926.2025.11402387-informational)](https://doi.org/10.1109/BigData66926.2025.11402387)
+
+
 Code for the IEEE BigData 2025 paper:
 
 > **Do Deeper Layers Explain Better? An LID-Based Study of Transformer Explainability**
@@ -94,7 +99,9 @@ It is excluded from the analysis, as in the paper.
 ## Data on Hugging Face
 
 The layer-wise LID results in `results/` are also available as a Hugging Face dataset, with a re-computation report:
-[kanekiii/deeper-layers-lid-bert](https://huggingface.co/datasets/kanekiii/deeper-layers-lid-bert)
+[kanekiii/deeper-layers-lid-bert](https://huggingface.co/datasets/kanekiii/deeper-layers-lid-bert).
+An interactive view of the results and of the LID estimator is at
+[kanekiii/deeper-layers-lid](https://huggingface.co/spaces/kanekiii/deeper-layers-lid).
 
 ```python
 from datasets import load_dataset
